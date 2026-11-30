@@ -1,0 +1,54 @@
+name: Publish Foundry modules
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '*/module.json'
+      - '.github/workflows/publish.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: foundry-module-releases
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: release-assets
+          path: release-assets
+          persist-credentials: false
+      - name: Publish versioned ZIPs
+        shell: bash
+        run: |
+          for manifest in */module.json; do
+            id=$(jq -er '.id' "$manifest")
+            version=$(jq -er '.version' "$manifest")
+            title=$(jq -er '.title' "$manifest")
+            tag="$id-$version"
+            asset="$tag.zip"
+            zip="release-assets/$asset"
+            download=$(jq -er '.download' "$manifest")
+            test "$download" = "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/releases/download/$tag/$asset"
+            test -f "$zip"
+            unzip -p "$zip" "$id/module.json" | diff - "$manifest"
+
+            if existing=$(gh release view "$tag" --json assets --jq '.assets[].name'); then
+              if ! grep -Fxq "$asset" <<< "$existing"; then
+                gh release upload "$tag" "$zip"
+              fi
+            else
+              gh release create "$tag" "$zip" --target "$GITHUB_SHA" \
+                --title "$title $version" --notes "Foundry VTT: $asset" --latest=false
+            fi
+          done
