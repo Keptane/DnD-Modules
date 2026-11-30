@@ -1,0 +1,36 @@
+{
+  "id": "tarot-arcana",
+  "title": "Арканы — гадание на картах",
+  "description": "Гадание на три или шесть карт из колоды в 78 арканов с выбором переворотов при применении.",
+  "version": "1.5.1",
+  "compatibility": {
+    "minimum": "12",
+    "maximum": "14"
+  },
+  "authors": [
+    {
+      "name": "Sergey"
+    }
+  ],
+  "esmodules": [
+    "scripts/main.mjs"
+  ],
+  "styles": [
+    "styles/tarot.css"
+  ],
+  "packs": [
+    {
+      "name": "tarot-abilities",
+      "label": "Арканы — способности",
+      "path": "packs/tarot-abilities",
+      "type": "Item",
+      "system": "dnd5e"
+    }
+  ],
+  "socket": true,
+  "readme": "README.md",
+  "license": "LICENSE.txt",
+  "url": "https://github.com/Keptane/DnD-Modules",
+  "manifest": "https://raw.githubusercontent.com/Keptane/DnD-Modules/main/tarot-arcana/module.json",
+  "download": "https://github.com/Keptane/DnD-Modules/releases/download/tarot-arcana-1.5.1/tarot-arcana-1.5.1.zip"
+}
