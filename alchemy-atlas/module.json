@@ -2,7 +2,7 @@
   "id": "alchemy-atlas",
   "title": "Алхимический атлас Фальси",
   "description": "Личные книги ингредиентов и катализаторов, варка зелий с решением мастера и списанием компонентов из инвентаря.",
-  "version": "2.1.4",
+  "version": "2.1.5",
   "socket": true,
   "compatibility": {
     "minimum": "14",
@@ -52,5 +52,5 @@
   "readme": "README.md",
   "url": "https://github.com/Keptane/DnD-Modules",
   "manifest": "https://raw.githubusercontent.com/Keptane/DnD-Modules/main/alchemy-atlas/module.json",
-  "download": "https://github.com/Keptane/DnD-Modules/releases/download/alchemy-atlas-2.1.4/alchemy-atlas-2.1.4.zip"
+  "download": "https://github.com/Keptane/DnD-Modules/releases/download/alchemy-atlas-2.1.5/alchemy-atlas-2.1.5.zip"
 }

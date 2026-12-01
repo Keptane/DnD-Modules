@@ -2,7 +2,7 @@
   "id": "cooking-atlas",
   "title": "Кулинарный атлас Фальсии",
   "description": "Книги повара и пивовара: региональные продукты, открытые рецепты, приготовление партий, готовые порции и трапеза.",
-  "version": "0.9.25",
+  "version": "0.9.26",
   "compatibility": {
     "minimum": "14",
     "verified": "14",
@@ -22,6 +22,18 @@
         "compatibility": {
           "minimum": "14.0.11"
         }
+      },
+      {
+        "id": "dae",
+        "type": "module"
+      },
+      {
+        "id": "socketlib",
+        "type": "module"
+      },
+      {
+        "id": "lib-wrapper",
+        "type": "module"
       }
     ]
   },
@@ -45,5 +57,5 @@
   "readme": "README.md",
   "url": "https://github.com/Keptane/DnD-Modules",
   "manifest": "https://raw.githubusercontent.com/Keptane/DnD-Modules/main/cooking-atlas/module.json",
-  "download": "https://github.com/Keptane/DnD-Modules/releases/download/cooking-atlas-0.9.25/cooking-atlas-0.9.25.zip"
+  "download": "https://github.com/Keptane/DnD-Modules/releases/download/cooking-atlas-0.9.26/cooking-atlas-0.9.26.zip"
 }
