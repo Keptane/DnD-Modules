@@ -2,7 +2,10 @@
   "id": "cooking-atlas",
   "title": "Кулинарный атлас Фальсии",
   "description": "Книги повара и пивовара: региональные продукты, открытые рецепты, приготовление партий, готовые порции и трапеза.",
-  "version": "0.9.26",
+  "version": "1.0.0",
+  "url": "https://github.com/Keptane/DnD-Modules/tree/main/cooking-atlas",
+  "manifest": "https://raw.githubusercontent.com/Keptane/DnD-Modules/main/cooking-atlas/module.json",
+  "download": "https://github.com/Keptane/DnD-Modules/releases/download/cooking-atlas-1.0.0/cooking-atlas-1.0.0.zip",
   "compatibility": {
     "minimum": "14",
     "verified": "14",
@@ -42,6 +45,21 @@
       "name": "Sergey"
     }
   ],
+  "packs": [
+    {
+      "name": "recipes",
+      "label": "Кулинарный атлас Фальсии",
+      "path": "packs/recipes",
+      "type": "JournalEntry",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "TRUSTED": "OBSERVER",
+        "ASSISTANT": "OWNER",
+        "GAMEMASTER": "OWNER"
+      },
+      "banner": "modules/cooking-atlas/assets/cookbook-banner.svg"
+    }
+  ],
   "esmodules": [
     "scripts/main.mjs"
   ],
@@ -54,8 +72,5 @@
     "styles/viewport.css",
     "styles/reading-pages.css"
   ],
-  "readme": "README.md",
-  "url": "https://github.com/Keptane/DnD-Modules",
-  "manifest": "https://raw.githubusercontent.com/Keptane/DnD-Modules/main/cooking-atlas/module.json",
-  "download": "https://github.com/Keptane/DnD-Modules/releases/download/cooking-atlas-0.9.26/cooking-atlas-0.9.26.zip"
+  "readme": "README.md"
 }
