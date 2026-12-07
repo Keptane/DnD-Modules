@@ -5,7 +5,7 @@
 | Модуль | Манифест для установки | Версия |
 | --- | --- | --- |
 | [Алхимический атлас Фальси / Falsi’s Alchemy Atlas](alchemy-atlas/) | [module.json](https://raw.githubusercontent.com/Keptane/DnD-Modules/main/alchemy-atlas/module.json) | 2.1.6 |
-| [Кулинарный атлас Фальсии / Falsia’s Cooking Atlas](cooking-atlas/) | [module.json](https://raw.githubusercontent.com/Keptane/DnD-Modules/main/cooking-atlas/module.json) | 1.0.0 |
+| [Кулинарный атлас Фальсии / Falsia’s Cooking Atlas](cooking-atlas/) | [module.json](https://raw.githubusercontent.com/Keptane/DnD-Modules/main/cooking-atlas/module.json) | 1.1.2 |
 | [Арканы — гадание на картах / Arcana — Tarot Readings](tarot-arcana/) | [module.json](https://raw.githubusercontent.com/Keptane/DnD-Modules/main/tarot-arcana/module.json) | 1.5.2 |
 
 ZIP-архивы для ручной установки доступны в разделе [Releases](https://github.com/Keptane/DnD-Modules/releases).
